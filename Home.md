@@ -1,7 +1,6 @@
 1. Welcome to the DiaGenKri wiki!
 
 Public repository for project DiaGenKri, online application for medical purposes.
-THIS FILE CONTAINS GENERAL INFORMATION ABOUT THE PROJECT
 
 PROJECT DESCRIPTION
 
